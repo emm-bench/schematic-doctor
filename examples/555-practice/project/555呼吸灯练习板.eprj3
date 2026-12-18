@@ -1,0 +1,96 @@
+{
+  "name": "555呼吸灯练习板",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-18 17:42:21",
+  "updated_at": "2026-12-18 17:42:21",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "嘉立创EDA CLI 练习：锂电池供电、Type-C 充电的 555 呼吸灯板",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "571e9dc9871991ab",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "8001dc898979832b": {
+        "uuid": "8001dc898979832b",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "d0eef875861dd388": {
+        "uuid": "d0eef875861dd388",
+        "name": "Schematic1",
+        "board": "8001dc898979832b",
+        "source": "",
+        "version": "1797587839827",
+        "updateTime": 1797587839827
+      }
+    },
+    "sheets": {
+      "de32d74ed3c7c848": {
+        "uuid": "de32d74ed3c7c848",
+        "title": "P1",
+        "schematic_uuid": "d0eef875861dd388",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797587839827",
+        "updateTime": 1797587839827
+      }
+    },
+    "pcbs": {
+      "c57ce29e48700295": {
+        "uuid": "c57ce29e48700295",
+        "title": "PCB1",
+        "board": "8001dc898979832b",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797587040974",
+        "updateTime": 1797587040974
+      }
+    },
+    "panels": {
+      "957da59bd09d1674": {
+        "uuid": "957da59bd09d1674",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "571e9dc9871991ab",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
