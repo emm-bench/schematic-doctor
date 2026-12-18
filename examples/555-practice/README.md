@@ -67,10 +67,20 @@
 
 未连接引脚：USB1 的 A6/A7/B6/B7（D+/D−）、A8/B8（SBU）；U1 的 6 STDBY#、7 CHRG#。
 
+## PCB 布局布线（2026-12-18 晚补完）
+
+1. `pcb_Document.importChanges(undefined, true)` 把原理图的 19 个元件与全部网络同步进 `PCB1`（元件沿用原理图相对布局）
+2. 在 `BOARD_OUTLINE` 层用闭合折线画板框：1640 × 1460 mil（约 41.7 × 37.1 mm），包住全部焊盘并留约 2.5 mm 边距
+3. `pcb_Document.startAutoRouting()` 启动作业式自动布线，轮询 `getAutoJobStatus` 至 `completed`
+   - 日志：`Routabitity: 100.000000%`
+   - 结果：145 段走线，飞线 `getRatlines().total = 0`（全部布通）
+   - `pcb_Drc.check()` 未报错
+4. 导出：`getGerberFile` → `export/gerber.zip`（顶/底层铜箔、丝印、阻焊、钢网、板框、钻孔、飞针测试文件）；`getPickAndPlaceFile` → `export/pick_and_place.csv`
+
 ## 已知限制与待办
 
-- `project/pcb/PCB1.epcb2` 目前为空：元件尚未导入 PCB，布局、布线、DRC 未做
-- 未打样、未焊接、未上电验证
+- 未打样、未焊接、未上电验证；Gerber 未在下单页做最终 DFM 复核
+- 未铺 GND 铜皮（目前 GND 靠走线连接），丝印/位号位置未整理
 - 呼吸效果依赖 R6/C7 的时间常数，需实测确认
 
 ## 文件说明
@@ -79,3 +89,5 @@
 - `export/netlist_Protel2.net`：Protel 2.0 网表
 - `export/bom.csv`：BOM（CSV）
 - `export/schematic.svg`：原理图 SVG 预览
+- `export/gerber.zip`：PCB 制版文件（Gerber + 钻孔）
+- `export/pick_and_place.csv`：贴片坐标文件
