@@ -1,6 +1,6 @@
 {
   "name": "原理图医生 · 规则库 v0",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "updated": "2026-12-19",
   "rules": [
     {
@@ -78,6 +78,19 @@
       "enabled": true,
       "options": {
         "net": "BOOT0",
+        "rail": "GND",
+        "min_resistors": 1,
+        "min_capacitors": 0
+      }
+    },
+    {
+      "id": "R008",
+      "type": "pull_resistor_on_net",
+      "name": "BOOT1 下拉电阻",
+      "severity": "medium",
+      "enabled": true,
+      "options": {
+        "net": "BOOT1",
         "rail": "GND",
         "min_resistors": 1,
         "min_capacitors": 0
