@@ -1,0 +1,87 @@
+{
+  "name": "原理图医生 · 规则库 v0",
+  "version": "0.1.0",
+  "updated": "2026-12-19",
+  "rules": [
+    {
+      "id": "R001",
+      "type": "footprint_pad_mismatch",
+      "name": "封装焊盘号与符号引脚号不一致",
+      "severity": "high",
+      "enabled": true,
+      "options": {
+        "severity_overrides": { "SW1": "low", "SW2": "low", "SW3": "low", "SW4": "low" }
+      }
+    },
+    {
+      "id": "R002",
+      "type": "single_pin_net",
+      "name": "单节点网络（只连了一个引脚的网络）",
+      "severity": "high",
+      "enabled": true
+    },
+    {
+      "id": "R003",
+      "type": "unconnected_pins",
+      "name": "未连接引脚",
+      "severity": "info",
+      "enabled": true
+    },
+    {
+      "id": "R004",
+      "type": "power_pin_check",
+      "name": "芯片电源脚接法（VDD / VBAT / VDDA / VSS / VSSA）",
+      "severity": "high",
+      "enabled": true,
+      "options": {
+        "expected": {
+          "VDD": ["3V3"],
+          "VBAT": ["3V3"],
+          "VDDA": ["VDDA"],
+          "VSS": ["GND"],
+          "VSSA": ["GND"]
+        }
+      }
+    },
+    {
+      "id": "R005",
+      "type": "decoupling_count",
+      "name": "电源去耦电容数量",
+      "severity": "high",
+      "enabled": true,
+      "options": {
+        "rails": [
+          { "net": "3V3", "min_small": 4, "min_bulk": 1 },
+          { "net": "VDDA", "min_small": 1, "min_bulk": 1 }
+        ]
+      }
+    },
+    {
+      "id": "R006",
+      "type": "pull_resistor_on_net",
+      "name": "复位网络上拉与对地电容",
+      "severity": "high",
+      "enabled": true,
+      "options": {
+        "net": "NRST",
+        "rail": "3V3",
+        "min_resistors": 1,
+        "min_capacitors": 1,
+        "warn_if_more_than": 1
+      }
+    },
+    {
+      "id": "R007",
+      "type": "pull_resistor_on_net",
+      "name": "BOOT0 下拉电阻",
+      "severity": "medium",
+      "enabled": true,
+      "options": {
+        "net": "BOOT0",
+        "rail": "GND",
+        "min_resistors": 1,
+        "min_capacitors": 0
+      }
+    }
+  ]
+}

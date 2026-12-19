@@ -30,12 +30,22 @@
 ## 目录结构
 
 ```text
-src/         Agent 与 CLI 适配层
-rules/       硬件检查规则库（YAML）
-examples/    测试工程（3 个案例）
+rules/       硬件检查规则库（v0 用 JSON，后续可扩展）
+tools/       check.py：读网表/BOM/焊盘 → 跑规则 → 出体检报告（纯 Python 标准库）
+fixtures/    测试样例数据（网表、BOM、封装焊盘）
+reports/     人工首检报告 + reports/auto/ 自动生成的体检报告
+examples/    练习工程（555 呼吸灯板：原理图、PCB、Gerber）
 docs/        立项说明、验收表、开发记录
-tests/       自动化测试
 ```
+
+## 快速开始（v0 自动体检）
+
+```bash
+python tools/check.py fixtures/stm32coreboard rules/rules_v0.json
+```
+
+规则库共 7 条：封装焊盘号与符号引脚号不一致、单节点网络、未连接引脚、芯片电源脚接法、去耦电容数量、复位网络上拉与对地电容、BOOT0 下拉电阻。
+结果同时写到 `reports/auto/` 下的 Markdown 报告。
 
 ## 开发进度
 
@@ -43,8 +53,7 @@ tests/       自动化测试
 - [x] 2026-12-18 CLI 环境打通与 555 练习板原理图（19 元件、11 网络，见 `examples/555-practice/`）
 - [x] 2026-12-18 555 练习板 PCB：板框、自动布线 100% 布通、DRC 未报错，导出 Gerber 与贴片坐标
 - [x] 2026-12-19 首份真实工程体检：STM32CoreBoard（58 元件 / 63 网络）→ 2 高 / 1 中 / 3 低 / 2 信息，见 `reports/2026-12-19-STM32CoreBoard-首检.md`
-- [ ] 规则引擎代码化（v0）+ 自动体检脚本
-- [ ] 一键修复 + 复验 + 回滚
+- [x] 2026-12-19 规则引擎 v0（7 条规则）+ 自动体检脚本，对 STM32CoreBoard 输出 高 2 / 中 0 / 低 5 / 信息 1
 - [ ] 一键修复 + 复验 + 回滚
 - [ ] 多模型实测
 - [ ] 演示视频与作品提交
