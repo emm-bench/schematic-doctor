@@ -248,6 +248,56 @@ def rule_pull_resistor_on_net(model, rule):
     return out, note
 
 
+def rule_diode_drop_on_power_path(model, rule):
+    """R009：电源路径上正向串联的二极管，压降后给稳压器输入留的余量够不够"""
+    opts = rule.get("options") or {}
+    power_nets = opts.get("power_nets") or {}
+    drops = opts.get("diode_drop") or {}
+    min_input = opts.get("min_regulator_input_v", 4.75)
+    out, notes = [], []
+    for des in sorted(model["components"]):
+        comp = model["components"][des]
+        anode = cathode = None
+        for num in sorted(comp["pins"], key=pin_sort_key):
+            p = comp["pins"][num]
+            nm = (p["name"] or "").strip().upper()
+            if nm == "A":
+                anode = p["net"]
+            elif nm == "K":
+                cathode = p["net"]
+        if not anode or not cathode or anode not in power_nets:
+            continue
+        if cathode in ("", "GND"):
+            continue
+        v_sup = power_nets[anode]
+        value = (comp["value"] or "").strip()
+        drop = drops.get(value.upper(), drops.get("default", 0.4))
+        v_out = v_sup - drop
+        members = model["nets"].get(cathode, [])
+        reg_inputs = [
+            m for m in members
+            if "VIN" in (m["name"] or "").strip().upper().split("_")
+            and m["des"] != des
+        ]
+        if not reg_inputs:
+            notes.append(f"{des}({value or '二极管'}) {anode}→{cathode}：按压降 {drop}V 估 {v_out:.1f}V，下游未见稳压器输入脚")
+            continue
+        loads = "、".join(f"{m['des']}.{m['pin']}({m['name']})" for m in sorted(reg_inputs, key=lambda x: x["des"]))
+        if v_out < min_input:
+            out.append(finding(
+                rule, rule["severity"], f"{des} {value} ({anode}→{cathode})",
+                f"{v_sup:.1f}V 经 {des}（{value}，正向压降约 {drop}V）后 {cathode}≈{v_out:.2f}V，"
+                f"低于稳压器输入下限约 {min_input}V（下游 {loads}），重载或低温时输出余量偏紧",
+                "确认实际负载电流；重载/低温场景改用 P-MOS 防反接或更低正向压降的器件；样板带载实测稳压输出是否仍在 3.3V±3%",
+            ))
+        else:
+            notes.append(f"{des}({value}) {anode}→{cathode}≈{v_out:.2f}V ≥ {min_input}V，余量充足")
+    note = "；".join(notes) if notes and not out else None
+    if not out and not notes:
+        note = "电源路径上未发现需评估压降的串联二极管"
+    return out, note
+
+
 RULE_FUNCS = {
     "footprint_pad_mismatch": rule_footprint_pad_mismatch,
     "single_pin_net": rule_single_pin_net,
@@ -255,6 +305,7 @@ RULE_FUNCS = {
     "power_pin_check": rule_power_pin_check,
     "decoupling_count": rule_decoupling_count,
     "pull_resistor_on_net": rule_pull_resistor_on_net,
+    "diode_drop_on_power_path": rule_diode_drop_on_power_path,
 }
 
 

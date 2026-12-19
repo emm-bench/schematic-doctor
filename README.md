@@ -44,7 +44,7 @@ docs/        立项说明、验收表、开发记录
 python tools/check.py fixtures/stm32coreboard rules/rules_v0.json
 ```
 
-规则库共 7 条：封装焊盘号与符号引脚号不一致、单节点网络、未连接引脚、芯片电源脚接法、去耦电容数量、复位网络上拉与对地电容、BOOT0 下拉电阻。
+规则库共 9 条（v0.1.2）：封装焊盘号与符号引脚号不一致、单节点网络、未连接引脚、芯片电源脚接法、去耦电容数量、复位网络上拉与对地电容、BOOT0 下拉电阻、BOOT1 下拉电阻、电源路径串联二极管压降余量。
 结果同时写到 `reports/auto/` 下的 Markdown 报告。
 
 ## 开发进度
@@ -54,6 +54,7 @@ python tools/check.py fixtures/stm32coreboard rules/rules_v0.json
 - [x] 2026-12-18 555 练习板 PCB：板框、自动布线 100% 布通、DRC 未报错，导出 Gerber 与贴片坐标
 - [x] 2026-12-19 首份真实工程体检：STM32CoreBoard（58 元件 / 63 网络）→ 2 高 / 1 中 / 3 低 / 2 信息，见 `reports/2026-12-19-STM32CoreBoard-首检.md`
 - [x] 2026-12-19 规则引擎 v0（7 条规则）+ 自动体检脚本，对 STM32CoreBoard 输出 高 2 / 中 0 / 低 5 / 信息 1
+- [x] 2026-12-19 规则库 v0.1.2（9 条）：补 R008 BOOT1 下拉、R009 电源路径串联二极管压降余量（新增 `diode_drop_on_power_path` 类型），对 STM32CoreBoard 输出 高 2 / 中 1 / 低 6 / 信息 1
 - [ ] 一键修复 + 复验 + 回滚
 - [ ] 多模型实测
 - [ ] 演示视频与作品提交

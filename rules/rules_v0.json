@@ -1,6 +1,6 @@
 {
   "name": "原理图医生 · 规则库 v0",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "updated": "2026-12-19",
   "rules": [
     {
@@ -94,6 +94,18 @@
         "rail": "GND",
         "min_resistors": 1,
         "min_capacitors": 0
+      }
+    },
+    {
+      "id": "R009",
+      "type": "diode_drop_on_power_path",
+      "name": "电源路径串联二极管压降余量",
+      "severity": "low",
+      "enabled": true,
+      "options": {
+        "power_nets": { "5V": 5.0, "3V3": 3.3, "12V": 12.0 },
+        "diode_drop": { "SS210": 0.4, "SS34": 0.45, "1N5819": 0.35, "default": 0.4 },
+        "min_regulator_input_v": 4.75
       }
     }
   ]
