@@ -1,0 +1,4615 @@
+{
+ "version": "2.0.0",
+ "projectId": "3edf4fde555f326bbe1febc8972dd47fb9a225551bd4080fbe919ddd3f19959f",
+ "components": {
+  "188f82074eb8ca32": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "5d426044a49a197c",
+    "Footprint": "3155bb1ff9b9dcd3",
+    "PCB Layer": "Default",
+    "Symbol": "5a832a6d5dcbe808",
+    "Designator": "J5",
+    "Origin Footprint": "PinHeader_1x05_P2.54mm_Vertical",
+    "Unique ID": "188f82074eb8ca32",
+    "Name": "Connector_Generic_Conn_01x05",
+    "Value": "HDR-1X5",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie538",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x05",
+    "FootprintName": "HDR-TH_5P-P2.54-V-M"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "Pin_3",
+     "number": "3",
+     "net": "DEBUG_TX",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "Pin_4",
+     "number": "4",
+     "net": "DEBUG_RX",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "Pin_5",
+     "number": "5",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    }
+   }
+  },
+  "353b166cc2dee846": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R1",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "353b166cc2dee846",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie547",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "6f63fc6711cfa315": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R2",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "6f63fc6711cfa315",
+    "Name": "Device_R",
+    "Value": "1k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie556",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "PWR_LED_A",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "6eb2f7ba7a12821c": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "20a67de8c87ac7c4",
+    "Footprint": "3a87647b709386c5",
+    "PCB Layer": "Default",
+    "Symbol": "7f1b99d7cf53504c",
+    "Designator": "D1",
+    "Origin Footprint": "LED_0805_2012Metric",
+    "Unique ID": "6eb2f7ba7a12821c",
+    "Name": "Device_LED",
+    "Value": "GREEN",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie565",
+    "Reuse Block": "",
+    "DeviceName": "Device_LED",
+    "FootprintName": "LED_0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "K",
+     "number": "1",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "A",
+     "number": "2",
+     "net": "PWR_LED_A",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "be1703a8306ee88a": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "e6611de06c62b98b",
+    "Footprint": "64b0d666a43d8d7d",
+    "PCB Layer": "Default",
+    "Symbol": "8d64508908addadb",
+    "Designator": "J6",
+    "Origin Footprint": "PinHeader_1x02_P2.54mm_Vertical",
+    "Unique ID": "be1703a8306ee88a",
+    "Name": "Connector_Generic_Conn_01x02",
+    "Value": "HDR-1X2",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie574",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x02",
+    "FootprintName": "HDR-TH_2P-P2.54-H-M_C9900051583"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "5V",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "cca08e5caf06c018": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "f51789b2689a5590",
+    "Footprint": "15b233c8302d41ca",
+    "PCB Layer": "Default",
+    "Symbol": "a9d3a8b42c7529dd",
+    "Designator": "D2",
+    "Origin Footprint": "D_SMA",
+    "Unique ID": "cca08e5caf06c018",
+    "Name": "Device_D",
+    "Value": "SS210",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie583",
+    "Reuse Block": "",
+    "DeviceName": "Device_D",
+    "FootprintName": "DO-214AC_L4.3-W2.7-LS5.3-RD"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "K",
+     "number": "1",
+     "net": "5V_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "A",
+     "number": "2",
+     "net": "5V",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "b4693cfd16d534cd": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "c77113c4aa0a1879",
+    "Footprint": "60fac611f93293eb",
+    "PCB Layer": "Default",
+    "Symbol": "4ecbabc62578beab",
+    "Designator": "C1",
+    "Origin Footprint": "C_0805_2012Metric",
+    "Unique ID": "b4693cfd16d534cd",
+    "Name": "Device_C_Polarized",
+    "Value": "22uF/16V",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie592",
+    "Reuse Block": "",
+    "DeviceName": "Device_C_Polarized",
+    "FootprintName": "C0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "5V_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "1bdc0ab44f99f92d": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0f141937b2bd51da",
+    "Footprint": "f7e4a08e62d6c09a",
+    "PCB Layer": "Default",
+    "Symbol": "6557c558f67bc238",
+    "Designator": "U1",
+    "Origin Footprint": "SOT-223-3_TabPin2",
+    "Unique ID": "1bdc0ab44f99f92d",
+    "Name": "Regulator_Linear_AMS1117-3.3",
+    "Value": "AMS1117-3.3",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie601",
+    "Reuse Block": "",
+    "DeviceName": "Regulator_Linear_AMS1117-3.3",
+    "FootprintName": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "GND",
+     "number": "1",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "VOUT",
+     "number": "2",
+     "net": "3V3_REG",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "VIN",
+     "number": "3",
+     "net": "5V_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    }
+   }
+  },
+  "a2c5d49bc5dde298": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "c77113c4aa0a1879",
+    "Footprint": "60fac611f93293eb",
+    "PCB Layer": "Default",
+    "Symbol": "4ecbabc62578beab",
+    "Designator": "C2",
+    "Origin Footprint": "C_0805_2012Metric",
+    "Unique ID": "a2c5d49bc5dde298",
+    "Name": "Device_C_Polarized",
+    "Value": "22uF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie610",
+    "Reuse Block": "",
+    "DeviceName": "Device_C_Polarized",
+    "FootprintName": "C0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3_REG",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "d450ceac7adb81c3": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "625bebcf3bd5d8d6",
+    "Footprint": "ec11a23dece43946",
+    "PCB Layer": "Default",
+    "Symbol": "4b7f9afabb456999",
+    "Designator": "L1",
+    "Origin Footprint": "L_1210_3225Metric",
+    "Unique ID": "d450ceac7adb81c3",
+    "Name": "Device_L",
+    "Value": "10uH",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie619",
+    "Reuse Block": "",
+    "DeviceName": "Device_L",
+    "FootprintName": "L1210"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3_REG",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "cc82bf2c2e22e605": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "c77113c4aa0a1879",
+    "Footprint": "60fac611f93293eb",
+    "PCB Layer": "Default",
+    "Symbol": "4ecbabc62578beab",
+    "Designator": "C3",
+    "Origin Footprint": "C_0805_2012Metric",
+    "Unique ID": "cc82bf2c2e22e605",
+    "Name": "Device_C_Polarized",
+    "Value": "22uF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie628",
+    "Reuse Block": "",
+    "DeviceName": "Device_C_Polarized",
+    "FootprintName": "C0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "3a68d3ddabf48558": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C4",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "3a68d3ddabf48558",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie637",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "fe89d0632cfce75f": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R3",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "fe89d0632cfce75f",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie646",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "KEY1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "ddba3c46cf8b8e66": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C5",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "ddba3c46cf8b8e66",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie655",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "KEY1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "c39dab7994ba8bcb": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "107197c2d3641499",
+    "Footprint": "d8da95852ec9aeb3",
+    "PCB Layer": "Default",
+    "Symbol": "1d26f223be7a702f",
+    "Designator": "SW1",
+    "Origin Footprint": "SW_SPST_PTS645",
+    "Unique ID": "c39dab7994ba8bcb",
+    "Name": "Switch_SW_Push",
+    "Value": "K2-1102SP",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie664",
+    "Reuse Block": "",
+    "DeviceName": "Switch_SW_Push",
+    "FootprintName": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0_KH-6X6X6H-STM"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "1",
+     "number": "1",
+     "net": "KEY1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "fdc86a4b576d9e98": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R4",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "fdc86a4b576d9e98",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie673",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "KEY2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "ab4a8fe24fad9fe4": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C6",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "ab4a8fe24fad9fe4",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie682",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "KEY2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "5cf9f4a776b330ee": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "107197c2d3641499",
+    "Footprint": "d8da95852ec9aeb3",
+    "PCB Layer": "Default",
+    "Symbol": "1d26f223be7a702f",
+    "Designator": "SW2",
+    "Origin Footprint": "SW_SPST_PTS645",
+    "Unique ID": "5cf9f4a776b330ee",
+    "Name": "Switch_SW_Push",
+    "Value": "K2-1102SP",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie691",
+    "Reuse Block": "",
+    "DeviceName": "Switch_SW_Push",
+    "FootprintName": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0_KH-6X6X6H-STM"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "1",
+     "number": "1",
+     "net": "KEY2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "9cdd622c9eeecfe7": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R5",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "9cdd622c9eeecfe7",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie700",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "KEY3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "48d2dd422533522c": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C7",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "48d2dd422533522c",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie709",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "KEY3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "2f7d3d657bff299d": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "107197c2d3641499",
+    "Footprint": "d8da95852ec9aeb3",
+    "PCB Layer": "Default",
+    "Symbol": "1d26f223be7a702f",
+    "Designator": "SW3",
+    "Origin Footprint": "SW_SPST_PTS645",
+    "Unique ID": "2f7d3d657bff299d",
+    "Name": "Switch_SW_Push",
+    "Value": "K2-1102SP",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie718",
+    "Reuse Block": "",
+    "DeviceName": "Switch_SW_Push",
+    "FootprintName": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0_KH-6X6X6H-STM"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "1",
+     "number": "1",
+     "net": "KEY3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "e06ccd13940482ac": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R6",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "e06ccd13940482ac",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie727",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "80f3708378e3d903": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C8",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "80f3708378e3d903",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie736",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "a09384242b90f9e9": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "107197c2d3641499",
+    "Footprint": "d8da95852ec9aeb3",
+    "PCB Layer": "Default",
+    "Symbol": "1d26f223be7a702f",
+    "Designator": "SW4",
+    "Origin Footprint": "SW_SPST_PTS645",
+    "Unique ID": "a09384242b90f9e9",
+    "Name": "Switch_SW_Push",
+    "Value": "K2-1102SP",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie745",
+    "Reuse Block": "",
+    "DeviceName": "Switch_SW_Push",
+    "FootprintName": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0_KH-6X6X6H-STM"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "1",
+     "number": "1",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "51bfc0e5166a1c40": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "cbb68128389e2115",
+    "Footprint": "2ddcabba4ecaa233",
+    "PCB Layer": "Default",
+    "Symbol": "96ec1c8782a47c28",
+    "Designator": "J1",
+    "Origin Footprint": "PinHeader_2x10_P2.54mm_Vertical",
+    "Unique ID": "51bfc0e5166a1c40",
+    "Name": "Connector_Generic_Conn_02x10_Odd_Even",
+    "Value": "HDR-2X10",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie754",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_02x10_Odd_Even",
+    "FootprintName": "HDR-TH_20P-P2.54-V-M-R2-C10-S2.54-2"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "SWDIO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "Pin_3",
+     "number": "3",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "Pin_4",
+     "number": "4",
+     "net": "SWCLK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "Pin_5",
+     "number": "5",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    },
+    "6": {
+     "name": "Pin_6",
+     "number": "6",
+     "net": "SWO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "6"
+     }
+    },
+    "7": {
+     "name": "Pin_7",
+     "number": "7",
+     "net": "",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "7"
+     }
+    },
+    "8": {
+     "name": "Pin_8",
+     "number": "8",
+     "net": "",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "8"
+     }
+    },
+    "9": {
+     "name": "Pin_9",
+     "number": "9",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "9"
+     }
+    },
+    "10": {
+     "name": "Pin_10",
+     "number": "10",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "10"
+     }
+    },
+    "11": {
+     "name": "Pin_11",
+     "number": "11",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "11"
+     }
+    },
+    "12": {
+     "name": "Pin_12",
+     "number": "12",
+     "net": "",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "12"
+     }
+    },
+    "13": {
+     "name": "Pin_13",
+     "number": "13",
+     "net": "",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "13"
+     }
+    },
+    "14": {
+     "name": "Pin_14",
+     "number": "14",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "14"
+     }
+    },
+    "15": {
+     "name": "Pin_15",
+     "number": "15",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "15"
+     }
+    },
+    "16": {
+     "name": "Pin_16",
+     "number": "16",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "16"
+     }
+    },
+    "17": {
+     "name": "Pin_17",
+     "number": "17",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "17"
+     }
+    },
+    "18": {
+     "name": "Pin_18",
+     "number": "18",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "18"
+     }
+    },
+    "19": {
+     "name": "Pin_19",
+     "number": "19",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "19"
+     }
+    },
+    "20": {
+     "name": "Pin_20",
+     "number": "20",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "20"
+     }
+    }
+   }
+  },
+  "ba2c6d155e7fd301": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R7",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "ba2c6d155e7fd301",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie763",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "SWDIO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "86d447fa2a9c8586": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R8",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "86d447fa2a9c8586",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie772",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "SWCLK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "1e1ffada38203b9e": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R9",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "1e1ffada38203b9e",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie781",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "PB4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "42baa21c67f8a3af": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "f57fb155693a4b4d",
+    "Footprint": "58c42e591134f460",
+    "PCB Layer": "Default",
+    "Symbol": "938e3098a8fda127",
+    "Designator": "H1",
+    "Origin Footprint": "PinHeader_1x07_P2.54mm_Vertical",
+    "Unique ID": "42baa21c67f8a3af",
+    "Name": "Connector_Generic_Conn_01x07",
+    "Value": "A2541HWV-7P",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie790",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x07",
+    "FootprintName": "HDR-TH_7P-P2.54-V-F_MW254R-11-07-74"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "Pin_3",
+     "number": "3",
+     "net": "OLED_SCK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "Pin_4",
+     "number": "4",
+     "net": "OLED_DIN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "Pin_5",
+     "number": "5",
+     "net": "OLED_RES",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    },
+    "6": {
+     "name": "Pin_6",
+     "number": "6",
+     "net": "OLED_DC",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "6"
+     }
+    },
+    "7": {
+     "name": "Pin_7",
+     "number": "7",
+     "net": "OLED_CS",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "7"
+     }
+    }
+   }
+  },
+  "41bc0941336b1513": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R10",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "41bc0941336b1513",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie799",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "OLED_CS",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "763cf8d5648cb4fd": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R11",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "763cf8d5648cb4fd",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie808",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "OLED_DC",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "15ac9218146e0f4b": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R12",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "15ac9218146e0f4b",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie817",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "OLED_RES",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "ff4077a9ca69db92": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R13",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "ff4077a9ca69db92",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie826",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "OLED_DIN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "8b54177fc4d64d35": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "abfaadf2869f5034",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R14",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "8b54177fc4d64d35",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie835",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603_SMD-CRCW060327R0FKEA"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "OLED_SCK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "220c9828e5ec91fa": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "09cebe30634bcd81",
+    "Footprint": "c650ff22a7bc7188",
+    "PCB Layer": "Default",
+    "Symbol": "3fe267c97ecddbb1",
+    "Designator": "X1",
+    "Origin Footprint": "Crystal_SMD_5032-2Pin_5.0x3.2mm",
+    "Unique ID": "220c9828e5ec91fa",
+    "Name": "Device_Crystal",
+    "Value": "8MHz",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie844",
+    "Reuse Block": "",
+    "DeviceName": "Device_Crystal",
+    "FootprintName": "OSC-SMD-2P_-L5.0-W3.2"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "1",
+     "number": "1",
+     "net": "OSC_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "2",
+     "number": "2",
+     "net": "OSC_OUT",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "7ddfd2f632a8b17d": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C9",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "7ddfd2f632a8b17d",
+    "Name": "Device_C",
+    "Value": "22pF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie853",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "OSC_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "3e75135af30e0f04": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C10",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "3e75135af30e0f04",
+    "Name": "Device_C",
+    "Value": "22pF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie862",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "OSC_OUT",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "bfe3f639d49cbe8f": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "09cebe30634bcd81",
+    "Footprint": "472b6a3828aaa1a9",
+    "PCB Layer": "Default",
+    "Symbol": "3fe267c97ecddbb1",
+    "Designator": "X2",
+    "Origin Footprint": "Crystal_SMD_3215-2Pin_3.2x1.5mm",
+    "Unique ID": "bfe3f639d49cbe8f",
+    "Name": "Device_Crystal",
+    "Value": "32.768kHz",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie871",
+    "Reuse Block": "",
+    "DeviceName": "Device_Crystal",
+    "FootprintName": "CRYSTAL-SMD_2P-L3.2-W1.5"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "1",
+     "number": "1",
+     "net": "OSC32_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "2",
+     "number": "2",
+     "net": "OSC32_OUT",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "20764de07767b3a1": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C11",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "20764de07767b3a1",
+    "Name": "Device_C",
+    "Value": "10pF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie880",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "OSC32_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "26a39bcafcc8ce7c": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C12",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "26a39bcafcc8ce7c",
+    "Name": "Device_C",
+    "Value": "10pF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie889",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "OSC32_OUT",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "feece054417b9159": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "d9da677adcdbf7b8",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R15",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "feece054417b9159",
+    "Name": "Device_R",
+    "Value": "1k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie898",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "LED1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "LED1_A",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "7a65b453ee5a9ec2": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "20a67de8c87ac7c4",
+    "Footprint": "3a87647b709386c5",
+    "PCB Layer": "Default",
+    "Symbol": "7f1b99d7cf53504c",
+    "Designator": "LED1",
+    "Origin Footprint": "LED_0805_2012Metric",
+    "Unique ID": "7a65b453ee5a9ec2",
+    "Name": "Device_LED",
+    "Value": "GREEN",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie907",
+    "Reuse Block": "",
+    "DeviceName": "Device_LED",
+    "FootprintName": "LED_0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "K",
+     "number": "1",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "A",
+     "number": "2",
+     "net": "LED1_A",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "3c543c7c58e1cc80": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "d9da677adcdbf7b8",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R16",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "3c543c7c58e1cc80",
+    "Name": "Device_R",
+    "Value": "1k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie916",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "LED2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "LED2_A",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "48c2d4982f4ec99a": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "20a67de8c87ac7c4",
+    "Footprint": "3a87647b709386c5",
+    "PCB Layer": "Default",
+    "Symbol": "7f1b99d7cf53504c",
+    "Designator": "LED2",
+    "Origin Footprint": "LED_0805_2012Metric",
+    "Unique ID": "48c2d4982f4ec99a",
+    "Name": "Device_LED",
+    "Value": "GREEN",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie925",
+    "Reuse Block": "",
+    "DeviceName": "Device_LED",
+    "FootprintName": "LED_0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "K",
+     "number": "1",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "A",
+     "number": "2",
+     "net": "LED2_A",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "3f6ee2b1a34b017f": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "625bebcf3bd5d8d6",
+    "Footprint": "ec11a23dece43946",
+    "PCB Layer": "Default",
+    "Symbol": "4b7f9afabb456999",
+    "Designator": "L2",
+    "Origin Footprint": "L_1210_3225Metric",
+    "Unique ID": "3f6ee2b1a34b017f",
+    "Name": "Device_L",
+    "Value": "10uH",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie934",
+    "Reuse Block": "",
+    "DeviceName": "Device_L",
+    "FootprintName": "L1210"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "VDDA",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "e7ba3aba9f9889c8": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "c77113c4aa0a1879",
+    "Footprint": "60fac611f93293eb",
+    "PCB Layer": "Default",
+    "Symbol": "4ecbabc62578beab",
+    "Designator": "C13",
+    "Origin Footprint": "C_0805_2012Metric",
+    "Unique ID": "e7ba3aba9f9889c8",
+    "Name": "Device_C_Polarized",
+    "Value": "22uF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie943",
+    "Reuse Block": "",
+    "DeviceName": "Device_C_Polarized",
+    "FootprintName": "C0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "VDDA",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "00361082df9d4549": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C14",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "00361082df9d4549",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie952",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "VDDA",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "86bb77bda672094d": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "c77113c4aa0a1879",
+    "Footprint": "60fac611f93293eb",
+    "PCB Layer": "Default",
+    "Symbol": "4ecbabc62578beab",
+    "Designator": "C15",
+    "Origin Footprint": "C_0805_2012Metric",
+    "Unique ID": "86bb77bda672094d",
+    "Name": "Device_C_Polarized",
+    "Value": "22uF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie961",
+    "Reuse Block": "",
+    "DeviceName": "Device_C_Polarized",
+    "FootprintName": "C0805"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "c8e923f96b539988": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C16",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "c8e923f96b539988",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie970",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "48700c84863a802e": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C17",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "48700c84863a802e",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie979",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "d9d0285421fe3ef0": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C18",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "d9d0285421fe3ef0",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie988",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "9b75bd895f0e39d2": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "88846c35494bd2fa",
+    "Footprint": "e3a1ad9f36a6cc52",
+    "PCB Layer": "Default",
+    "Symbol": "892a2b0b93b3f945",
+    "Designator": "C19",
+    "Origin Footprint": "C_0603_1608Metric",
+    "Unique ID": "9b75bd895f0e39d2",
+    "Name": "Device_C",
+    "Value": "100nF",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie997",
+    "Reuse Block": "",
+    "DeviceName": "Device_C",
+    "FootprintName": "C0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "6346d187b4e0bc9c": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "d9da677adcdbf7b8",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R17",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "6346d187b4e0bc9c",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1006",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "BOOT0",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "b7e18a508253e952": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "e6611de06c62b98b",
+    "Footprint": "64b0d666a43d8d7d",
+    "PCB Layer": "Default",
+    "Symbol": "8d64508908addadb",
+    "Designator": "H2",
+    "Origin Footprint": "PinHeader_1x02_P2.54mm_Vertical",
+    "Unique ID": "b7e18a508253e952",
+    "Name": "Connector_Generic_Conn_01x02",
+    "Value": "HDR-1X2",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1015",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x02",
+    "FootprintName": "HDR-TH_2P-P2.54-H-M_C9900051583"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "BOOT0",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  },
+  "48f0ae2437312dae": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "1698f179d0a8c019",
+    "Footprint": "cf766d87aa815a94",
+    "PCB Layer": "Default",
+    "Symbol": "b60ee16a21b6f0bd",
+    "Designator": "U2",
+    "Origin Footprint": "LQFP-64_10x10mm_P0.5mm",
+    "Unique ID": "48f0ae2437312dae",
+    "Name": "MCU_ST_STM32F1_STM32F103RCTx",
+    "Value": "STM32F103RCT6",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1024",
+    "Reuse Block": "",
+    "DeviceName": "MCU_ST_STM32F1_STM32F103RCTx",
+    "FootprintName": "ELQFP-64_L10.0-W10.0-P0.50-LS12.0-BL-EP5.8"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "VBAT",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "PC13",
+     "number": "2",
+     "net": "PC13",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "PC14",
+     "number": "3",
+     "net": "OSC32_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "PC15",
+     "number": "4",
+     "net": "OSC32_OUT",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "PD0",
+     "number": "5",
+     "net": "OSC_IN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    },
+    "6": {
+     "name": "PD1",
+     "number": "6",
+     "net": "OSC_OUT",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "6"
+     }
+    },
+    "7": {
+     "name": "NRST",
+     "number": "7",
+     "net": "NRST",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "7"
+     }
+    },
+    "8": {
+     "name": "PC0",
+     "number": "8",
+     "net": "PC0",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "8"
+     }
+    },
+    "9": {
+     "name": "PC1",
+     "number": "9",
+     "net": "PC1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "9"
+     }
+    },
+    "10": {
+     "name": "PC2",
+     "number": "10",
+     "net": "PC2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "10"
+     }
+    },
+    "11": {
+     "name": "PC3",
+     "number": "11",
+     "net": "PC3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "11"
+     }
+    },
+    "12": {
+     "name": "VSSA",
+     "number": "12",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "12"
+     }
+    },
+    "13": {
+     "name": "VDDA",
+     "number": "13",
+     "net": "VDDA",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "13"
+     }
+    },
+    "14": {
+     "name": "PA0",
+     "number": "14",
+     "net": "KEY1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "14"
+     }
+    },
+    "15": {
+     "name": "PA1",
+     "number": "15",
+     "net": "KEY2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "15"
+     }
+    },
+    "16": {
+     "name": "PA2",
+     "number": "16",
+     "net": "KEY3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "16"
+     }
+    },
+    "17": {
+     "name": "PA3",
+     "number": "17",
+     "net": "PA3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "17"
+     }
+    },
+    "18": {
+     "name": "VSS_4",
+     "number": "18",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "18"
+     }
+    },
+    "19": {
+     "name": "VDD_4",
+     "number": "19",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "19"
+     }
+    },
+    "20": {
+     "name": "PA4",
+     "number": "20",
+     "net": "PA4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "20"
+     }
+    },
+    "21": {
+     "name": "PA5",
+     "number": "21",
+     "net": "PA5",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "21"
+     }
+    },
+    "22": {
+     "name": "PA6",
+     "number": "22",
+     "net": "PA6",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "22"
+     }
+    },
+    "23": {
+     "name": "PA7",
+     "number": "23",
+     "net": "PA7",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "23"
+     }
+    },
+    "24": {
+     "name": "PC4",
+     "number": "24",
+     "net": "PC4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "24"
+     }
+    },
+    "25": {
+     "name": "PC5",
+     "number": "25",
+     "net": "PC5",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "25"
+     }
+    },
+    "26": {
+     "name": "PB0",
+     "number": "26",
+     "net": "LED2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "26"
+     }
+    },
+    "27": {
+     "name": "PB1",
+     "number": "27",
+     "net": "OLED_RES",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "27"
+     }
+    },
+    "28": {
+     "name": "PB2",
+     "number": "28",
+     "net": "PB2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "28"
+     }
+    },
+    "29": {
+     "name": "PB10",
+     "number": "29",
+     "net": "PB10",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "29"
+     }
+    },
+    "30": {
+     "name": "PB11",
+     "number": "30",
+     "net": "PB11",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "30"
+     }
+    },
+    "31": {
+     "name": "VSS_1",
+     "number": "31",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "31"
+     }
+    },
+    "32": {
+     "name": "VDD_1",
+     "number": "32",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "32"
+     }
+    },
+    "33": {
+     "name": "PB12",
+     "number": "33",
+     "net": "OLED_CS",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "33"
+     }
+    },
+    "34": {
+     "name": "PB13",
+     "number": "34",
+     "net": "OLED_SCK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "34"
+     }
+    },
+    "35": {
+     "name": "PB14",
+     "number": "35",
+     "net": "OLED_DC",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "35"
+     }
+    },
+    "36": {
+     "name": "PB15",
+     "number": "36",
+     "net": "OLED_DIN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "36"
+     }
+    },
+    "37": {
+     "name": "PC6",
+     "number": "37",
+     "net": "PC6",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "37"
+     }
+    },
+    "38": {
+     "name": "PC7",
+     "number": "38",
+     "net": "PC7",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "38"
+     }
+    },
+    "39": {
+     "name": "PC8",
+     "number": "39",
+     "net": "PC8",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "39"
+     }
+    },
+    "40": {
+     "name": "PC9",
+     "number": "40",
+     "net": "PC9",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "40"
+     }
+    },
+    "41": {
+     "name": "PA8",
+     "number": "41",
+     "net": "LED1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "41"
+     }
+    },
+    "42": {
+     "name": "PA9",
+     "number": "42",
+     "net": "DEBUG_TX",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "42"
+     }
+    },
+    "43": {
+     "name": "PA10",
+     "number": "43",
+     "net": "DEBUG_RX",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "43"
+     }
+    },
+    "44": {
+     "name": "PA11",
+     "number": "44",
+     "net": "PA11",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "44"
+     }
+    },
+    "45": {
+     "name": "PA12",
+     "number": "45",
+     "net": "PA12",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "45"
+     }
+    },
+    "46": {
+     "name": "PA13",
+     "number": "46",
+     "net": "SWDIO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "46"
+     }
+    },
+    "47": {
+     "name": "VSS_2",
+     "number": "47",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "47"
+     }
+    },
+    "48": {
+     "name": "VDD_2",
+     "number": "48",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "48"
+     }
+    },
+    "49": {
+     "name": "PA14",
+     "number": "49",
+     "net": "SWCLK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "49"
+     }
+    },
+    "50": {
+     "name": "PA15",
+     "number": "50",
+     "net": "PA15",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "50"
+     }
+    },
+    "51": {
+     "name": "PC10",
+     "number": "51",
+     "net": "PC10",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "51"
+     }
+    },
+    "52": {
+     "name": "PC11",
+     "number": "52",
+     "net": "PC11",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "52"
+     }
+    },
+    "53": {
+     "name": "PC12",
+     "number": "53",
+     "net": "PC12",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "53"
+     }
+    },
+    "54": {
+     "name": "PD2",
+     "number": "54",
+     "net": "PD2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "54"
+     }
+    },
+    "55": {
+     "name": "PB3",
+     "number": "55",
+     "net": "SWO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "55"
+     }
+    },
+    "56": {
+     "name": "PB4",
+     "number": "56",
+     "net": "PB4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "56"
+     }
+    },
+    "57": {
+     "name": "PB5",
+     "number": "57",
+     "net": "PB5",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "57"
+     }
+    },
+    "58": {
+     "name": "PB6",
+     "number": "58",
+     "net": "PB6",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "58"
+     }
+    },
+    "59": {
+     "name": "PB7",
+     "number": "59",
+     "net": "PB7",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "59"
+     }
+    },
+    "60": {
+     "name": "BOOT0",
+     "number": "60",
+     "net": "BOOT0",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "60"
+     }
+    },
+    "61": {
+     "name": "PB8",
+     "number": "61",
+     "net": "PB8",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "61"
+     }
+    },
+    "62": {
+     "name": "PB9",
+     "number": "62",
+     "net": "PB9",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "62"
+     }
+    },
+    "63": {
+     "name": "VSS_3",
+     "number": "63",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "63"
+     }
+    },
+    "64": {
+     "name": "VDD_3",
+     "number": "64",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "64"
+     }
+    }
+   }
+  },
+  "1fb9863844ab5169": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "56b6b1704a5f8ba4",
+    "Footprint": "f2ea78d084490640",
+    "PCB Layer": "Default",
+    "Symbol": "46c4c482d4c296f2",
+    "Designator": "J2",
+    "Origin Footprint": "PinHeader_1x20_P2.54mm_Vertical",
+    "Unique ID": "1fb9863844ab5169",
+    "Name": "Connector_Generic_Conn_01x20",
+    "Value": "HDR-1X20",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1033",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x20",
+    "FootprintName": "HDR-TH_20P-P2.54-V-M"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "Pin_3",
+     "number": "3",
+     "net": "KEY1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "Pin_4",
+     "number": "4",
+     "net": "KEY2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "Pin_5",
+     "number": "5",
+     "net": "KEY3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    },
+    "6": {
+     "name": "Pin_6",
+     "number": "6",
+     "net": "PA3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "6"
+     }
+    },
+    "7": {
+     "name": "Pin_7",
+     "number": "7",
+     "net": "PA4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "7"
+     }
+    },
+    "8": {
+     "name": "Pin_8",
+     "number": "8",
+     "net": "PA5",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "8"
+     }
+    },
+    "9": {
+     "name": "Pin_9",
+     "number": "9",
+     "net": "PA6",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "9"
+     }
+    },
+    "10": {
+     "name": "Pin_10",
+     "number": "10",
+     "net": "PA7",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "10"
+     }
+    },
+    "11": {
+     "name": "Pin_11",
+     "number": "11",
+     "net": "LED1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "11"
+     }
+    },
+    "12": {
+     "name": "Pin_12",
+     "number": "12",
+     "net": "DEBUG_TX",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "12"
+     }
+    },
+    "13": {
+     "name": "Pin_13",
+     "number": "13",
+     "net": "DEBUG_RX",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "13"
+     }
+    },
+    "14": {
+     "name": "Pin_14",
+     "number": "14",
+     "net": "PA11",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "14"
+     }
+    },
+    "15": {
+     "name": "Pin_15",
+     "number": "15",
+     "net": "PA12",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "15"
+     }
+    },
+    "16": {
+     "name": "Pin_16",
+     "number": "16",
+     "net": "SWDIO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "16"
+     }
+    },
+    "17": {
+     "name": "Pin_17",
+     "number": "17",
+     "net": "SWCLK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "17"
+     }
+    },
+    "18": {
+     "name": "Pin_18",
+     "number": "18",
+     "net": "PA15",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "18"
+     }
+    },
+    "19": {
+     "name": "Pin_19",
+     "number": "19",
+     "net": "VDDA",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "19"
+     }
+    },
+    "20": {
+     "name": "Pin_20",
+     "number": "20",
+     "net": "5V",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "20"
+     }
+    }
+   }
+  },
+  "bd3ee0abdb58119f": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "56b6b1704a5f8ba4",
+    "Footprint": "f2ea78d084490640",
+    "PCB Layer": "Default",
+    "Symbol": "46c4c482d4c296f2",
+    "Designator": "J3",
+    "Origin Footprint": "PinHeader_1x20_P2.54mm_Vertical",
+    "Unique ID": "bd3ee0abdb58119f",
+    "Name": "Connector_Generic_Conn_01x20",
+    "Value": "HDR-1X20",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1042",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x20",
+    "FootprintName": "HDR-TH_20P-P2.54-V-M"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "Pin_3",
+     "number": "3",
+     "net": "LED2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "Pin_4",
+     "number": "4",
+     "net": "OLED_RES",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "Pin_5",
+     "number": "5",
+     "net": "PB2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    },
+    "6": {
+     "name": "Pin_6",
+     "number": "6",
+     "net": "SWO",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "6"
+     }
+    },
+    "7": {
+     "name": "Pin_7",
+     "number": "7",
+     "net": "PB4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "7"
+     }
+    },
+    "8": {
+     "name": "Pin_8",
+     "number": "8",
+     "net": "PB5",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "8"
+     }
+    },
+    "9": {
+     "name": "Pin_9",
+     "number": "9",
+     "net": "PB6",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "9"
+     }
+    },
+    "10": {
+     "name": "Pin_10",
+     "number": "10",
+     "net": "PB7",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "10"
+     }
+    },
+    "11": {
+     "name": "Pin_11",
+     "number": "11",
+     "net": "PB8",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "11"
+     }
+    },
+    "12": {
+     "name": "Pin_12",
+     "number": "12",
+     "net": "PB9",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "12"
+     }
+    },
+    "13": {
+     "name": "Pin_13",
+     "number": "13",
+     "net": "PB10",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "13"
+     }
+    },
+    "14": {
+     "name": "Pin_14",
+     "number": "14",
+     "net": "PB11",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "14"
+     }
+    },
+    "15": {
+     "name": "Pin_15",
+     "number": "15",
+     "net": "OLED_CS",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "15"
+     }
+    },
+    "16": {
+     "name": "Pin_16",
+     "number": "16",
+     "net": "OLED_SCK",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "16"
+     }
+    },
+    "17": {
+     "name": "Pin_17",
+     "number": "17",
+     "net": "OLED_DC",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "17"
+     }
+    },
+    "18": {
+     "name": "Pin_18",
+     "number": "18",
+     "net": "OLED_DIN",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "18"
+     }
+    },
+    "19": {
+     "name": "Pin_19",
+     "number": "19",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "19"
+     }
+    },
+    "20": {
+     "name": "Pin_20",
+     "number": "20",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "20"
+     }
+    }
+   }
+  },
+  "7aadee231938cadd": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "56b6b1704a5f8ba4",
+    "Footprint": "f2ea78d084490640",
+    "PCB Layer": "Default",
+    "Symbol": "46c4c482d4c296f2",
+    "Designator": "J4",
+    "Origin Footprint": "PinHeader_1x20_P2.54mm_Vertical",
+    "Unique ID": "7aadee231938cadd",
+    "Name": "Connector_Generic_Conn_01x20",
+    "Value": "HDR-1X20",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1051",
+    "Reuse Block": "",
+    "DeviceName": "Connector_Generic_Conn_01x20",
+    "FootprintName": "HDR-TH_20P-P2.54-V-M"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "Pin_1",
+     "number": "1",
+     "net": "3V3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "Pin_2",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    },
+    "3": {
+     "name": "Pin_3",
+     "number": "3",
+     "net": "PC0",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "3"
+     }
+    },
+    "4": {
+     "name": "Pin_4",
+     "number": "4",
+     "net": "PC1",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "4"
+     }
+    },
+    "5": {
+     "name": "Pin_5",
+     "number": "5",
+     "net": "PC2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "5"
+     }
+    },
+    "6": {
+     "name": "Pin_6",
+     "number": "6",
+     "net": "PC3",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "6"
+     }
+    },
+    "7": {
+     "name": "Pin_7",
+     "number": "7",
+     "net": "PC4",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "7"
+     }
+    },
+    "8": {
+     "name": "Pin_8",
+     "number": "8",
+     "net": "PC5",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "8"
+     }
+    },
+    "9": {
+     "name": "Pin_9",
+     "number": "9",
+     "net": "PC6",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "9"
+     }
+    },
+    "10": {
+     "name": "Pin_10",
+     "number": "10",
+     "net": "PC7",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "10"
+     }
+    },
+    "11": {
+     "name": "Pin_11",
+     "number": "11",
+     "net": "PC8",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "11"
+     }
+    },
+    "12": {
+     "name": "Pin_12",
+     "number": "12",
+     "net": "PC9",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "12"
+     }
+    },
+    "13": {
+     "name": "Pin_13",
+     "number": "13",
+     "net": "PC10",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "13"
+     }
+    },
+    "14": {
+     "name": "Pin_14",
+     "number": "14",
+     "net": "PC11",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "14"
+     }
+    },
+    "15": {
+     "name": "Pin_15",
+     "number": "15",
+     "net": "PC12",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "15"
+     }
+    },
+    "16": {
+     "name": "Pin_16",
+     "number": "16",
+     "net": "PC13",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "16"
+     }
+    },
+    "17": {
+     "name": "Pin_17",
+     "number": "17",
+     "net": "PD2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "17"
+     }
+    },
+    "18": {
+     "name": "Pin_18",
+     "number": "18",
+     "net": "5V",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "18"
+     }
+    },
+    "19": {
+     "name": "Pin_19",
+     "number": "19",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "19"
+     }
+    },
+    "20": {
+     "name": "Pin_20",
+     "number": "20",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "20"
+     }
+    }
+   }
+  },
+  "fix_R18_pulldown": {
+   "props": {
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Device": "0ad884d040125439",
+    "Footprint": "d9da677adcdbf7b8",
+    "PCB Layer": "Default",
+    "Symbol": "7b627626ee830e0f",
+    "Designator": "R18",
+    "Origin Footprint": "R_0603_1608Metric",
+    "Unique ID": "fix_R18_pulldown",
+    "Name": "Device_R",
+    "Value": "10k",
+    "User doc link": "~",
+    "Group ID": "",
+    "Channel ID": "$1ie1006",
+    "Reuse Block": "",
+    "DeviceName": "Device_R",
+    "FootprintName": "R0603"
+   },
+   "altLibs": {
+    "devices": [],
+    "footprints": []
+   },
+   "pinInfoMap": {
+    "1": {
+     "name": "~",
+     "number": "1",
+     "net": "PB2",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "1"
+     }
+    },
+    "2": {
+     "name": "~",
+     "number": "2",
+     "net": "GND",
+     "pinClass": "",
+     "pinDifferentialPairClass": "",
+     "props": {
+      "Pin Number": "2"
+     }
+    }
+   }
+  }
+ },
+ "designRule": {
+  "trackPhysics": {
+   "copperThickness1oz": {
+    "name": "copperThickness1oz",
+    "isDefault": true,
+    "unit": "mm",
+    "strokeValue": {
+     "common": {
+      "min": 0.127,
+      "max": 2.54,
+      "default": 0.254
+     }
+    }
+   },
+   "copperThickness2oz": {
+    "name": "copperThickness2oz",
+    "isDefault": false,
+    "unit": "mm",
+    "strokeValue": {
+     "common": {
+      "min": 0.203,
+      "max": 2.54,
+      "default": 0.254
+     }
+    }
+   }
+  },
+  "netRule": {
+   "3V3": {
+    "net": "3V3",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "GND": {
+    "net": "GND",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "DEBUG_TX": {
+    "net": "DEBUG_TX",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "DEBUG_RX": {
+    "net": "DEBUG_RX",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "NRST": {
+    "net": "NRST",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PWR_LED_A": {
+    "net": "PWR_LED_A",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "5V": {
+    "net": "5V",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "5V_IN": {
+    "net": "5V_IN",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "3V3_REG": {
+    "net": "3V3_REG",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "KEY1": {
+    "net": "KEY1",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "KEY2": {
+    "net": "KEY2",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "KEY3": {
+    "net": "KEY3",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "SWDIO": {
+    "net": "SWDIO",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "SWCLK": {
+    "net": "SWCLK",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "SWO": {
+    "net": "SWO",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB4": {
+    "net": "PB4",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OLED_SCK": {
+    "net": "OLED_SCK",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OLED_DIN": {
+    "net": "OLED_DIN",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OLED_RES": {
+    "net": "OLED_RES",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OLED_DC": {
+    "net": "OLED_DC",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OLED_CS": {
+    "net": "OLED_CS",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OSC_IN": {
+    "net": "OSC_IN",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OSC_OUT": {
+    "net": "OSC_OUT",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OSC32_IN": {
+    "net": "OSC32_IN",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "OSC32_OUT": {
+    "net": "OSC32_OUT",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "LED1": {
+    "net": "LED1",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "LED1_A": {
+    "net": "LED1_A",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "LED2": {
+    "net": "LED2",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "LED2_A": {
+    "net": "LED2_A",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "VDDA": {
+    "net": "VDDA",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "BOOT0": {
+    "net": "BOOT0",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC13": {
+    "net": "PC13",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC0": {
+    "net": "PC0",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC1": {
+    "net": "PC1",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC2": {
+    "net": "PC2",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC3": {
+    "net": "PC3",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA3": {
+    "net": "PA3",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA4": {
+    "net": "PA4",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA5": {
+    "net": "PA5",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA6": {
+    "net": "PA6",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA7": {
+    "net": "PA7",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC4": {
+    "net": "PC4",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC5": {
+    "net": "PC5",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB2": {
+    "net": "PB2",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB10": {
+    "net": "PB10",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB11": {
+    "net": "PB11",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB9": {
+    "net": "PB9",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB8": {
+    "net": "PB8",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB7": {
+    "net": "PB7",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB6": {
+    "net": "PB6",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PB5": {
+    "net": "PB5",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PD2": {
+    "net": "PD2",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC12": {
+    "net": "PC12",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC11": {
+    "net": "PC11",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC10": {
+    "net": "PC10",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA15": {
+    "net": "PA15",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA12": {
+    "net": "PA12",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PA11": {
+    "net": "PA11",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC9": {
+    "net": "PC9",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC8": {
+    "net": "PC8",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC7": {
+    "net": "PC7",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   },
+   "PC6": {
+    "net": "PC6",
+    "ruleMap": {
+     "TrackPhysics": ""
+    }
+   }
+  }
+ },
+ "differentialPair": {},
+ "netClass": {},
+ "equalLengthNetGroup": {},
+ "differentialPairGroups": {}
+}
