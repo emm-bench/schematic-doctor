@@ -396,9 +396,25 @@ def main():
 
     out_dir = ROOT / "reports" / "auto"
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_file = out_dir / f"{datetime.now():%Y-%m-%d_%H%M}_{fixture_name}_自动体检.md"
+    stamp = f"{datetime.now():%Y-%m-%d_%H%M}"
+    out_file = out_dir / f"{stamp}_{fixture_name}_自动体检.md"
     out_file.write_text(md, encoding="utf-8")
     print(f"\n报告已写入：{out_file.relative_to(ROOT)}")
+
+    # 额外输出结构化 JSON，供 ai_report.py 做大模型增强。
+    # 这一步不改变上面的 Markdown 报告，只是多写一份机器可读的数据。
+    findings_json = {
+        "fixture": fixture_name,
+        "rules_version": rules_doc.get("version", ""),
+        "generated": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "counts": counts,
+        "components": len(model["components"]),
+        "nets": len([n for n in model["nets"] if n]),
+        "findings": findings,
+    }
+    json_file = out_dir / f"{stamp}_{fixture_name}_findings.json"
+    json_file.write_text(json.dumps(findings_json, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"结构化数据：{json_file.relative_to(ROOT)}  ← 供 ai_report.py 使用")
     return 0
 
 
